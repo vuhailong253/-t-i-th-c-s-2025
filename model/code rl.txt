@@ -1,0 +1,59 @@
+Ts = 0.1;
+Tf = 10;
+mdl = 'rlwatertankPIDTune';
+open_system(mdl)
+
+[env,obsInfo,actInfo] = localCreatePIDEnv(mdl);
+numObservations = obsInfo.Dimension(1);
+numActions = prod(actInfo.Dimension);
+rng(0)
+
+initialGain = single([1e-3 2 2]);
+actorNetwork = [
+    featureInputLayer(numObservations,'Normalization','none','Name','state')
+    fullyConnectedPILayer(initialGain, 'Action')];
+actorNetwork = dlnetwork(actorNetwork);
+actorOptions = rlOptimizerOptions('LearnRate',1e-3,'GradientThreshold',1);
+actor = rlContinuousDeterministicActor(actorNetwork,obsInfo,actInfo);
+
+criticNetwork = localCreateCriticNetwork(numObservations,numActions);
+criticOpts = rlOptimizerOptions('LearnRate',1e-3,'GradientThreshold',1);
+
+critic1 = rlQValueFunction(dlnetwork(criticNetwork),obsInfo,actInfo,...
+    'ObservationInputNames','state','ActionInputNames','action');
+critic2 = rlQValueFunction(dlnetwork(criticNetwork),obsInfo,actInfo,...
+    'ObservationInputNames','state','ActionInputNames','action');
+critic = [critic1 critic2];
+
+agentOpts = rlTD3AgentOptions(...
+    'SampleTime',Ts,...
+    'MiniBatchSize',128, ...
+    'ExperienceBufferLength',1e6,...
+    'ActorOptimizerOptions',actorOptions,...
+    'CriticOptimizerOptions',criticOpts);
+agentOpts.TargetPolicySmoothModel.StandardDeviation = sqrt(0.1);
+
+
+agent = rlTD3Agent(actor,critic,agentOpts);
+
+maxepisodes = 1000;
+maxsteps = ceil(Tf/Ts);
+trainOpts = rlTrainingOptions(...
+    'MaxEpisodes',maxepisodes, ...
+    'MaxStepsPerEpisode',maxsteps, ...
+    'ScoreAveragingWindowLength',100, ...
+    'Verbose',false, ...
+    'Plots','training-progress',...
+    'StopTrainingCriteria','AverageReward',...
+    'StopTrainingValue',-355);
+
+ trainingStats = train(agent,env,trainOpts);
+
+actor = getActor(agent);
+parameters = getLearnableParameters(actor);
+Kir = abs(parameters{1}(1))
+Kdr = abs(parameters{1}(2))
+Kpr = abs(parameters{1}(3))
+
+set_param('optsim1',SimulationCommand='start');
+      F = evalin('base','e2')   

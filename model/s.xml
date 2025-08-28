@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<SimscapeMultibodyImportXML version="2.0" xmlns="urn:mathworks:SimscapeMultibody:import" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<Created by="" on="08/22/25||09:36:46" using="Simscape Multibody Link Version 7.4" from="SolidWorks 30.5.0"/>
+<ModelUnits mass="kilogram" length="millimeter"/>
+<DataUnits mass="kilogram" length="meter"/>
+<RootAssembly name="" uid="" version="103">
+<AssemblyFile name="" type="SolidWorks Assembly"/>
+<InstanceTree>
+<Instance name="file lap ghep theo truc z-1" uid="file lap ghep theo truc z-1" grounded="true" entityUid="file lap ghep theo truc z" rigid="true">
+<Transform>
+<Rotation>1 9.5028999312626711e-16 0 1.2339646468751799e-16 1.0547118733938999e-15 -1 -1.00189824321937e-15 1 1.068589661201712e-15</Rotation>
+<Translation>-5.0518148554092503 1.4765209337193903e-14 -0.50156948958082392</Translation>
+</Transform>
+<Instance name="Assem2-1" uid="Assem2-1" grounded="true" entityUid="Assem2" rigid="true">
+<Transform>
+<Rotation>0.86602540378443882 -3.8377759148558191e-16 0.49999999999999983 6.7302030392211602e-16 1 -6.0458317831980099e-16 -0.49999999999999994 8.8785011870236818e-16 0.8660254037844386</Rotation>
+<Translation>-5.4115028040946402 163.00156948958099 -0.054906311717248087</Translation>
+</Transform>
+<Instance name="5-2" uid="5-2" grounded="true" entityUid="5*:*Default">
+<Transform>
+<Rotation>-0.86602540378443882 4.5709347955910846e-16 -0.5 7.1500310072710268e-16 1 0 0.49999999999999983 -3.6888688938986005e-16 -0.8660254037844386</Rotation>
+<Translation>-26.005499999999994 -162.5 15.014282425410851</Translation>
+</Transform>
+</Instance>
+<Instance name="5-3" uid="5-3" grounded="true" entityUid="5*:*Default">
+<Transform>
+<Rotation>4.7184478546569145e-15 0 1 6.9096606714730934e-16 1 -1.047964653628979e-16 -0.99999999999999978 6.6339485063399926e-16 4.7184478546569153e-15</Rotation>
+<Translation>1.4743761767022079e-13 -162.5 -30.028564850821695</Translation>
+</Transform>
+</Instance>
+<Instance name="5-1" uid="5-1" grounded="true" entityUid="5*:*Default">
+<Transform>
+<Rotation>0.86602540378443416 -6.6467018779185475e-16 -0.50000000000000822 6.2557220879755187e-16 1 0 0.50000000000000788 -3.0633488243567855e-16 0.86602540378443416</Rotation>
+<Translation>26.005500000000016 -162.50000000000003 15.0142824254111</Translation>
+</Transform>
+</Instance>
+<Instance name="Part1(Default_As Machined_)-2" uid="Part1(Default_As Machined_)-2" grounded="true" entityUid="Part1(Default_As Machined_)*:*Default">
+<Transform>
+<Rotation>-1.0000000000000002 0 4.9960036108132044e-15 0 1 0 -5.0515147620444623e-15 0 -0.99999999999999989</Rotation>
+<Translation>1.5276668818842154e-13 -161 -33.781341600554192</Translation>
+</Transform>
+</Instance>
+<Instance name="Part1(Default_As Machined_)-3" uid="Part1(Default_As Machined_)-3" grounded="true" entityUid="Part1(Default_As Machined_)*:*Default">
+<Transform>
+<Rotation>0.50000000000000822 0 0.86602540378443416 0 1 -1.1380929874479204e-16 -0.86602540378443416 0 0.50000000000000788</Rotation>
+<Translation>29.255500000000016 -161 16.890670800277348</Translation>
+</Transform>
+</Instance>
+<Instance name="Part1(Default_As Machined_)-1" uid="Part1(Default_As Machined_)-1" grounded="true" entityUid="Part1(Default_As Machined_)*:*Default">
+<Transform>
+<Rotation>0.5 -1.280184341086526e-16 -0.86602540378443882 0 1 0 0.8660254037844386 0 0.49999999999999983</Rotation>
+<Translation>-29.255499999999994 -161 16.8906708002771</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="Assem4-1" uid="Assem4-1" grounded="true" entityUid="Assem4" rigid="true">
+<Transform>
+<Rotation>9.5387901914226378e-15 1.999266539235341e-16 1 1.0616507672978073e-15 1 -3.2049038886950783e-16 -1 1.0928757898653861e-15 9.7235792858238345e-15</Rotation>
+<Translation>11.211825078519139 -1.8799396045931105 15.11535868828275</Translation>
+</Transform>
+<Instance name="Rack and Pinion(Default-_flexible1)-1" uid="Rack and Pinion(Default-_flexible1)-1" grounded="true" entityUid="Rack and Pinion(Default-_flexible1)" rigid="true">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>13.8815150505962 72.179939528281508 3.9450086785180023</Translation>
+</Transform>
+<Instance name="SpurGear1(GearTrax)-1" uid="SpurGear1(GearTrax)-1" grounded="true" entityUid="SpurGear1(GearTrax)*:*Default">
+<Transform>
+<Rotation>0.15044640541306656 0.98861816648202816 -5.0872798291168506e-16 -0.98861816648202816 0.1504464054130665 0 0 0 1</Rotation>
+<Translation>-2.3929999999999998 -2.5060957284495089e-05 0</Translation>
+</Transform>
+</Instance>
+<Instance name="SpurGear2(GearTrax)-1" uid="SpurGear2(GearTrax)-1" grounded="true" entityUid="SpurGear2(GearTrax)*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>6.6613381477509392e-15 91.77652229438948 -0.2950086785180126</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="Rack and Pinion(Default)-1" uid="Rack and Pinion(Default)-1" grounded="true" entityUid="Rack and Pinion(Default)" rigid="true">
+<Transform>
+<Rotation>-1 0 -5.9072612433862685e-16 0 1 -5.7714786866640669e-16 1.1745114483417086e-15 -7.2229464499640339e-16 -1</Rotation>
+<Translation>16.459045136684896 72.179939604593002 3.9549913214814367</Translation>
+</Transform>
+<Instance name="SpurGear1(GearTrax)-1" uid="SpurGear1(GearTrax)-1" grounded="true" entityUid="SpurGear1(GearTrax)*:*Default">
+<Transform>
+<Rotation>-0.98860075006212123 0.15056080823578 2.1496101761539261e-14 -0.15056080823578005 -0.98860075006212123 -6.6590190128022529e-16 2.182504750387719e-14 -4.1516064760669433e-15 1</Rotation>
+<Translation>-2.3929999999999998 -5.0535050633015999e-06 5.3290705182007514e-14</Translation>
+</Transform>
+</Instance>
+<Instance name="SpurGear2(GearTrax)-1" uid="SpurGear2(GearTrax)-1" grounded="true" entityUid="SpurGear2(GearTrax)*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>2.2204460492503131e-15 91.776522218077602 -0.29500867851806944</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="Part10-1" uid="Part10-1" grounded="true" entityUid="Part10*:*Default">
+<Transform>
+<Rotation>1 5.0872818143503208e-16 0 0 0 1 0 -1 0</Rotation>
+<Translation>14.113509999999998 62.379939604592998 1.4999999999999929</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="Assem4-1-1" uid="Assem4-1-1" grounded="true" entityUid="Assem4-1" rigid="true">
+<Transform>
+<Rotation>0.8660254037844386 -7.4896708743577879e-16 -0.49999999999999994 -1.8927241532643111e-16 1 -1.6171035542454279e-15 0.49999999999999983 1.519617764955682e-15 0.86602540378443882</Rotation>
+<Translation>-26.861001617543501 -1.8799396045931185 6.7561854300643311</Translation>
+</Transform>
+<Instance name="Rack and Pinion(Default)-1-1" uid="Rack and Pinion(Default)-1-1" grounded="true" entityUid="Rack and Pinion(Default)-1" rigid="true">
+<Transform>
+<Rotation>-1 0 -8.8817841970012523e-16 0 1 -6.1775422401377769e-16 8.8817841970012523e-16 -6.1775422401377769e-16 -1</Rotation>
+<Translation>16.459045136684896 72.179939604593002 3.9549913214814474</Translation>
+</Transform>
+<Instance name="SpurGear1(GearTrax)-1" uid="SpurGear1(GearTrax)-1" grounded="true" entityUid="SpurGear1(GearTrax)*:*Default">
+<Transform>
+<Rotation>-0.98860075006212111 0.15056080823577994 2.1760371282653068e-14 -0.15056080823578008 -0.98860075006212123 -7.7044232226285059e-16 2.1601193655149184e-14 -4.0003442314451473e-15 1</Rotation>
+<Translation>-2.3929999999999954 -5.0535050633015999e-06 5.6843418860808015e-14</Translation>
+</Transform>
+</Instance>
+<Instance name="SpurGear2(GearTrax)-1" uid="SpurGear2(GearTrax)-1" grounded="true" entityUid="SpurGear2(GearTrax)*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>3.5527136788005009e-15 91.776522218077602 -0.29500867851807655</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="Rack and Pinion(Default-_flexible1)-1-1" uid="Rack and Pinion(Default-_flexible1)-1-1" grounded="true" entityUid="Rack and Pinion(Default-_flexible1)-1" rigid="true">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>13.881515050596198 72.179939528281523 3.9450086785180147</Translation>
+</Transform>
+<Instance name="SpurGear1(GearTrax)-1" uid="SpurGear1(GearTrax)-1" grounded="true" entityUid="SpurGear1(GearTrax)*:*Default">
+<Transform>
+<Rotation>0.15044640541306656 0.98861816648202816 -2.9378231935420986e-16 -0.98861816648202816 0.15044640541306656 0 0 2.9868218861074012e-16 0.99999999999999989</Rotation>
+<Translation>-2.3930000000000007 -2.5060957284495089e-05 0</Translation>
+</Transform>
+</Instance>
+<Instance name="SpurGear2(GearTrax)-1" uid="SpurGear2(GearTrax)-1" grounded="true" entityUid="SpurGear2(GearTrax)*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>5.3290705182007514e-15 91.776522294389522 -0.29500867851800194</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="Part10-1" uid="Part10-1" grounded="true" entityUid="Part10*:*Default">
+<Transform>
+<Rotation>0.99999999999999989 2.7755575615628904e-16 0 0 0 1 2.7755575615628923e-16 -1.0000000000000002 0</Rotation>
+<Translation>14.113509999999998 62.379939604592998 1.5</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="Assem4-2-1" uid="Assem4-2-1" grounded="true" entityUid="Assem4-2" rigid="true">
+<Transform>
+<Rotation>-0.86602540378443882 -9.2193125749427577e-16 -0.49999999999999983 -7.6319784497943809e-16 1 -3.1553207088467195e-16 0.49999999999999994 1.3609570901050176e-16 -0.8660254037844386</Rotation>
+<Translation>-0.58517360763099191 -1.8799396045930652 -22.03598892938955</Translation>
+</Transform>
+<Instance name="Rack and Pinion(Default)-2-1" uid="Rack and Pinion(Default)-2-1" grounded="true" entityUid="Rack and Pinion(Default)-2" rigid="true">
+<Transform>
+<Rotation>-1 0 -8.3266726846886731e-16 0 1 -6.598889617759275e-16 8.8817841970012563e-16 -6.3955355188688247e-16 -0.99999999999999978</Rotation>
+<Translation>16.459045136684907 72.179939604593017 3.9549913214814438</Translation>
+</Transform>
+<Instance name="SpurGear1(GearTrax)-1" uid="SpurGear1(GearTrax)-1" grounded="true" entityUid="SpurGear1(GearTrax)*:*Default">
+<Transform>
+<Rotation>-0.98860075006212134 0.15056080823578011 2.1760371282653068e-14 -0.15056080823577997 -0.98860075006212123 -7.4864299438974778e-16 2.1522112634204925e-14 -4.0061217742413519e-15 0.99999999999999978</Rotation>
+<Translation>-2.3930000000000007 -5.0535050633015999e-06 5.3290705182007514e-14</Translation>
+</Transform>
+</Instance>
+<Instance name="SpurGear2(GearTrax)-1" uid="SpurGear2(GearTrax)-1" grounded="true" entityUid="SpurGear2(GearTrax)*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>-3.5527136788005009e-15 91.776522218077616 -0.29500867851807655</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="Rack and Pinion(Default-_flexible1)-2-1" uid="Rack and Pinion(Default-_flexible1)-2-1" grounded="true" entityUid="Rack and Pinion(Default-_flexible1)-2" rigid="true">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>13.881515050596208 72.179939528281523 3.9450086785180112</Translation>
+</Transform>
+<Instance name="SpurGear1(GearTrax)-1" uid="SpurGear1(GearTrax)-1" grounded="true" entityUid="SpurGear1(GearTrax)*:*Default">
+<Transform>
+<Rotation>0.15044640541306648 0.98861816648202827 -2.2204460492503175e-16 -0.98861816648202816 0.15044640541306659 0 0 2.7517240818740763e-16 0.99999999999999978</Rotation>
+<Translation>-2.3930000000000025 -2.5060957284495089e-05 0</Translation>
+</Transform>
+</Instance>
+<Instance name="SpurGear2(GearTrax)-1" uid="SpurGear2(GearTrax)-1" grounded="true" entityUid="SpurGear2(GearTrax)*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>1.1546319456101628e-14 91.776522294389522 -0.2950086785180055</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="Part10-1" uid="Part10-1" grounded="true" entityUid="Part10*:*Default">
+<Transform>
+<Rotation>1 2.2204460492503175e-16 0 0 0 1 2.2204460492503086e-16 -0.99999999999999978 0</Rotation>
+<Translation>14.113510000000007 62.379939604592998 1.4999999999999964</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="phan de-1" uid="phan de-1" grounded="true" entityUid="phan de" rigid="true">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>-0.019139381001647138 15.501569489581051 -3.6823718641683253e-14</Translation>
+</Transform>
+<Instance name="phan de gian 2-1" uid="phan de gian 2-1" grounded="true" entityUid="phan de gian 2*:*Default">
+<Transform>
+<Rotation>-1.7128342114787492e-16 1 0 -8.1172449940117182e-16 0 1 1 0 8.3948007501679719e-16</Rotation>
+<Translation>-2.6645352591003757e-15 60.500000000000007 5.0788544538516125e-14</Translation>
+</Transform>
+</Instance>
+<Instance name="phan de gian-1" uid="phan de gian-1" grounded="true" entityUid="phan de gian*:*Default">
+<Transform>
+<Rotation>-1.7128342114787492e-16 1 0 -8.1172449940117182e-16 0 1 1 0 8.394800750167962e-16</Rotation>
+<Translation>-1.7763568394002505e-15 46.5 3.9035823488280999e-14</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="Motor new2-5" uid="Motor new2-5" grounded="true" entityUid="Motor new2*:*Default">
+<Transform>
+<Rotation>-0.49999999999999983 -0.86602540378443882 -8.8123975247901082e-16 -3.4703687474651935e-16 -7.1164537990040008e-16 1 -0.8660254037844386 0.49999999999999994 0</Rotation>
+<Translation>-10.657015119262601 70.299999999999997 -16.503910153316649</Translation>
+</Transform>
+</Instance>
+<Instance name="Motor new2-3" uid="Motor new2-3" grounded="true" entityUid="Motor new2*:*Default">
+<Transform>
+<Rotation>1 1.2339646468751799e-16 -1.00189824321937e-15 9.5028999312626711e-16 1.0547118733938999e-15 1 0 -1 1.068589661201712e-15</Rotation>
+<Translation>11.456825078519238 70.299999999999997 -3.7366613117171847</Translation>
+</Transform>
+</Instance>
+<Instance name="Motor new2-1" uid="Motor new2-1" grounded="true" entityUid="Motor new2*:*Default">
+<Transform>
+<Rotation>-0.49999999999999994 0.8660254037844386 -7.2109590638939879e-16 -1.6136341072934731e-15 -2.1816640322316961e-16 1 0.86602540378443882 0.49999999999999983 1.5342869065563822e-15</Rotation>
+<Translation>-17.034160105911958 70.299999999999997 12.712616653991541</Translation>
+</Transform>
+</Instance>
+<Instance name="Motor new2-2" uid="Motor new2-2" grounded="true" entityUid="Motor new2*:*Default">
+<Transform>
+<Rotation>1 1.2339646468751799e-16 -1.00189824321937e-15 9.5028999312626711e-16 1.0547118733938999e-15 1 0 -1 1.068589661201712e-15</Rotation>
+<Translation>11.456825078519177 70.299999999999983 3.6817550000182404</Translation>
+</Transform>
+</Instance>
+<Instance name="Motor new2-4" uid="Motor new2-4" grounded="true" entityUid="Motor new2*:*Default">
+<Transform>
+<Rotation>-0.49999999999999994 0.8660254037844386 -7.0635340150137497e-16 -1.6108151816450127e-15 -2.3356207407246357e-16 1 0.86602540378443882 0.49999999999999983 1.539543480758082e-15</Rotation>
+<Translation>-10.657173384891204 70.299999999999997 16.394371653991548</Translation>
+</Transform>
+</Instance>
+<Instance name="Motor new2-6" uid="Motor new2-6" grounded="true" entityUid="Motor new2*:*Default">
+<Transform>
+<Rotation>-0.49999999999999983 -0.86602540378443882 -8.8123975247901082e-16 -3.4703687474651935e-16 -7.1164537990040008e-16 1 -0.8660254037844386 0.49999999999999994 0</Rotation>
+<Translation>-17.034001840283352 70.299999999999983 -12.822155153316698</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="Part3-1" uid="Part3-1" grounded="true" entityUid="Part3*:*Default">
+<Transform>
+<Rotation>0 1 9.5028999312627007e-16 -1 0 2.2910958618491598e-16 2.2910958618491598e-16 -9.5028999312627007e-16 1</Rotation>
+<Translation>-1.86270333294085 3.264615990094105 68.5</Translation>
+</Transform>
+</Instance>
+<Instance name="Part4(Default_As Machined_)-1" uid="Part4(Default_As Machined_)-1" grounded="true" entityUid="Part4(Default_As Machined_)*:*Default">
+<Transform>
+<Rotation>1 9.3664290822823107e-16 0 0 2.9191131944261746e-16 -1 -9.3664290822823107e-16 1 2.9191131944261746e-16</Rotation>
+<Translation>-54.1752190418403 7.9719672359253197e-14 68.5</Translation>
+</Transform>
+</Instance>
+<Instance name="bat giac-1" uid="bat giac-1" grounded="true" entityUid="bat giac*:*Default">
+<Transform>
+<Rotation>-0.49999999999999989 -0.86602540378443871 9.95248410387752e-16 0.86602540378443871 -0.49999999999999989 2.2066913227732949e-16 3.0651913081064048e-16 9.7224497261053666e-16 1</Rotation>
+<Translation>38.502669032375195 51.7542648054295 87.5</Translation>
+</Transform>
+</Instance>
+<Instance name="support-1" uid="support-1" grounded="true" entityUid="support*:*Default">
+<Transform>
+<Rotation>-1.5479041807526599e-16 9.50670173468869e-16 1 1 2.2204460492503151e-16 1.7047908578983998e-16 -2.2551405187698502e-16 1 -9.510503538114691e-16</Rotation>
+<Translation>36.786940279837097 8.0491169285323799e-14 62.700000000000003</Translation>
+</Transform>
+</Instance>
+<Instance name="support-2" uid="support-2" grounded="true" entityUid="support*:*Default">
+<Transform>
+<Rotation>0 -1 -9.2397194237238592e-16 -1 0 -2.3939183968479903e-16 2.3939183968479953e-16 9.2397194237238592e-16 -1</Rotation>
+<Translation>66.217762360117504 8.748557434046231e-14 82.5</Translation>
+</Transform>
+</Instance>
+<Instance name="pin-3" uid="pin-3" grounded="true" entityUid="pin*:*Default">
+<Transform>
+<Rotation>0.99999501062742546 0.0031589112452662213 -1.8268645476600247e-16 1.8325727220436256e-16 -1.8041124150158806e-16 1 0.0031589112452662213 -0.99999501062742546 -1.8098923482063051e-16</Rotation>
+<Translation>66.217762360117604 -10.5 80.5</Translation>
+</Transform>
+</Instance>
+<Instance name="pin-2" uid="pin-2" grounded="true" entityUid="pin*:*Default">
+<Transform>
+<Rotation>0.98931594887971519 0.14578735642101845 -1.8268645476600198e-16 2.0712056542946103e-16 -1.52422161289322e-16 1 0.14578735642101845 -0.98931594887971519 -1.8098923482062999e-16</Rotation>
+<Translation>38.786940279837097 8.6999999999999993 62.700000000000003</Translation>
+</Transform>
+</Instance>
+<Instance name="thanh support-2" uid="thanh support-2" grounded="true" entityUid="thanh support*:*Default">
+<Transform>
+<Rotation>2.1810242742587201e-16 0.54434250764525971 0.8388630605590347 -1 -1.2866080325933935e-16 3.4348630337315539e-16 2.949029909160575e-16 -0.8388630605590347 0.54434250764525971</Rotation>
+<Translation>52.487383839562703 9.5999999999999996 71.623065746755401</Translation>
+</Transform>
+</Instance>
+<Instance name="thanh support-1" uid="thanh support-1" grounded="true" entityUid="thanh support*:*Default">
+<Transform>
+<Rotation>2.1810242742587251e-16 0.54434250764525971 0.8388630605590347 -1 -1.2866080325933974e-16 3.4348630337315588e-16 2.9490299091605804e-16 -0.8388630605590347 0.54434250764525971</Rotation>
+<Translation>52.487383839562703 -9.5999999999999996 71.623065746755401</Translation>
+</Transform>
+</Instance>
+<Instance name="pin-1" uid="pin-1" grounded="true" entityUid="pin*:*Default">
+<Transform>
+<Rotation>0.99999501062742546 0.0031589112452662213 -1.8268645476600247e-16 1.8325727220436256e-16 -1.8041124150158806e-16 1 0.0031589112452662213 -0.99999501062742546 -1.8098923482063051e-16</Rotation>
+<Translation>38.786940279837097 -10.5 62.700000000000003</Translation>
+</Transform>
+</Instance>
+<Instance name="pin-4" uid="pin-4" grounded="true" entityUid="pin*:*Default">
+<Transform>
+<Rotation>0.99999501062742546 0.0031589112452662213 -1.8268645476600247e-16 1.8325727220436256e-16 -1.8041124150158806e-16 1 0.0031589112452662213 -0.99999501062742546 -1.8098923482063051e-16</Rotation>
+<Translation>66.217762360117604 8.6999999999999993 80.5</Translation>
+</Transform>
+</Instance>
+</InstanceTree>
+<Constraints>
+</Constraints>
+</RootAssembly>
+<Assemblies>
+<Assembly name="file lap ghep theo truc z" uid="file lap ghep theo truc z" version="103">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="file lap ghep theo truc z.sldasm" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="Assem2" uid="Assem2" version="103">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="Assem2.sldasm" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="Assem4" uid="Assem4" version="103">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="Assem4.sldasm" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="Rack and Pinion(Default-_flexible1)" uid="Rack and Pinion(Default-_flexible1)" version="103">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="Rack and Pinion(Default-_flexible1).sldasm" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="Rack and Pinion(Default)" uid="Rack and Pinion(Default)" version="103">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="Rack and Pinion(Default).sldasm" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="Assem4-1" uid="Assem4-1" version="103">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="Assem4-1.sldasm" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="Rack and Pinion(Default)-1" uid="Rack and Pinion(Default)-1" version="103">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="Rack and Pinion(Default)-1.sldasm" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="Rack and Pinion(Default-_flexible1)-1" uid="Rack and Pinion(Default-_flexible1)-1" version="103">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="Rack and Pinion(Default-_flexible1)-1.sldasm" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="Assem4-2" uid="Assem4-2" version="103">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="Assem4-2.sldasm" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="Rack and Pinion(Default)-2" uid="Rack and Pinion(Default)-2" version="103">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="Rack and Pinion(Default)-2.sldasm" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="Rack and Pinion(Default-_flexible1)-2" uid="Rack and Pinion(Default-_flexible1)-2" version="103">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="Rack and Pinion(Default-_flexible1)-2.sldasm" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="phan de" uid="phan de" version="103">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="phan de.sldasm" type="SolidWorks Assembly"/>
+</Assembly>
+</Assemblies>
+<Parts>
+<Part name="5" uid="5*:*Default" version="104">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="5.sldprt" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>1265279.5345603381</Mass>
+<CenterOfMass>0 -3.2103439511738823 0</CenterOfMass>
+<Inertia>27007230.067716833 31782407.21159533 27007230.067716833 1.9297488435789538e-09 -1.9415461977847692e-09 0</Inertia>
+</MassProperties>
+<GeometryFile name="5_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.92549019607843142" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.92549019607843142" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46274509803921571" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Motor new2" uid="Motor new2*:*Default" version="108">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Motor new2.sldprt" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>299642.42291726288</Mass>
+<CenterOfMass>-5.8300758498380008 -0.7879102663965728 0.25403525989671633</CenterOfMass>
+<Inertia>1378253.2274077404 4379623.6757388376 4126728.1086078612 2618.509192406354 191416.61304739828 -61214.368087768911</Inertia>
+</MassProperties>
+<GeometryFile name="Motor new2_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.74901960784313726" g="0.76078431372549016" b="0.74509803921568629" a="1"/>
+<Diffuse r="0.74901960784313726" g="0.76078431372549016" b="0.74509803921568629" a="1"/>
+<Specular r="0.37450980392156863" g="0.38039215686274508" b="0.37254901960784315" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Part1(Default_As Machined_)" uid="Part1(Default_As Machined_)*:*Default" version="211">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Part1(Default_As Machined_).sldprt" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>892006.76823267515</Mass>
+<CenterOfMass>-2.9068831793791834e-05 79.999638864726805 -3.752777877381122</CenterOfMass>
+<Inertia>2028195437.0888903 37982107.955257334 2028195687.0291443 -419.92524032737128 71.335177162613036 -915.61552954697981</Inertia>
+</MassProperties>
+<GeometryFile name="Part1(Default_As Machined_)_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.92549019607843142" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.92549019607843142" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46274509803921571" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Part10" uid="Part10*:*Default" version="104">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Part10.sldprt" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>711323.10921036289</Mass>
+<CenterOfMass>1.0567550000000001 0.12249329424677566 9.9921039495235284</CenterOfMass>
+<Inertia>20134626.340742145 31748036.437599603 12529352.507476434 -126.3368076229181 2.3886209461745209e-10 -3.7474280286606522e-12</Inertia>
+</MassProperties>
+<GeometryFile name="Part10_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.92549019607843142" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.92549019607843142" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46274509803921571" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Part3" uid="Part3*:*Default" version="104">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Part3.sldprt" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>7225019.0347836856</Mass>
+<CenterOfMass>3.2646159900940446 -52.39929287358899 3.5</CenterOfMass>
+<Inertia>768325221.2093513 571475449.2657088 1280796348.3576601 7.253091194610239e-09 1.7149925923831701e-08 2.1905393860840808e-07</Inertia>
+</MassProperties>
+<GeometryFile name="Part3_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.74901960784313726" g="1" b="1" a="1"/>
+<Diffuse r="0.74901960784313726" g="1" b="1" a="1"/>
+<Specular r="0.37450980392156863" g="0.5" b="0.5" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Part4(Default_As Machined_)" uid="Part4(Default_As Machined_)*:*Default" version="167">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Part4(Default_As Machined_).sldprt" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>680645.76624172216</Mass>
+<CenterOfMass>0.0170761625045713 44.582433880005212 0.006867713054628675</CenterOfMass>
+<Inertia>399604041.57126361 32354235.330245558 399565845.02340972 66705.441121692391 56641.67705609047 -409111.9689320465</Inertia>
+</MassProperties>
+<GeometryFile name="Part4(Default_As Machined_)_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.74901960784313726" g="1" b="1" a="1"/>
+<Diffuse r="0.74901960784313726" g="1" b="1" a="1"/>
+<Specular r="0.37450980392156863" g="0.5" b="0.5" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SpurGear1(GearTrax)" uid="SpurGear1(GearTrax)*:*Default" version="104">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SpurGear1(GearTrax).sldprt" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>28334.918106001689</Mass>
+<CenterOfMass>1.837512510303266e-06 8.6907106176838694e-08 0.0050006226575529805</CenterOfMass>
+<Inertia>57808.581049883709 57810.982603484976 100319.84105349836 -0.020876565536321105 -0.54864687107075827 0.42899566620665364</Inertia>
+</MassProperties>
+<GeometryFile name="SpurGear1(GearTrax)_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.74901960784313726" g="0.76078431372549016" b="0.74509803921568629" a="1"/>
+<Diffuse r="0.74901960784313726" g="0.76078431372549016" b="0.74509803921568629" a="1"/>
+<Specular r="0.37450980392156863" g="0.38039215686274508" b="0.37254901960784315" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SpurGear2(GearTrax)" uid="SpurGear2(GearTrax)*:*Default" version="104">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SpurGear2(GearTrax).sldprt" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>358661.07881298545</Mass>
+<CenterOfMass>0.52959747559635295 -80.044580067432491 0.30000000000000016</CenterOfMass>
+<Inertia>784276050.25227594 187805.51938032621 784270178.78909707 -5.7996742735240317e-09 1.2048211697646866e-10 4691.6064392370481</Inertia>
+</MassProperties>
+<GeometryFile name="SpurGear2(GearTrax)_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.92549019607843142" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.92549019607843142" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46274509803921571" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="bat giac" uid="bat giac*:*Default" version="104">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="bat giac.sldprt" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>6627416.9979695277</Mass>
+<CenterOfMass>-53.96264369941975 10.042489012727358 -2.5</CenterOfMass>
+<Inertia>714451651.53764343 714451651.53764439 1401289065.5837481 2.2851054382044875e-08 -4.3504163234805089e-08 4.3655745685100463e-08</Inertia>
+</MassProperties>
+<GeometryFile name="bat giac_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.74901960784313726" g="1" b="1" a="1"/>
+<Diffuse r="0.74901960784313726" g="1" b="1" a="1"/>
+<Specular r="0.37450980392156863" g="0.5" b="0.5" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="phan de gian 2" uid="phan de gian 2*:*Default" version="104">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="phan de gian 2.sldprt" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>12177666.796223186</Mass>
+<CenterOfMass>0.0018081209331918778 25.067531424939894 6.4410689832850805</CenterOfMass>
+<Inertia>1256857380.5282242 3185608204.6141453 4154939713.6391363 44047136.638168946 -56344.319668222481 119012.32218670312</Inertia>
+</MassProperties>
+<GeometryFile name="phan de gian 2_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.92549019607843142" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.92549019607843142" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46274509803921571" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="phan de gian" uid="phan de gian*:*Default" version="104">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="phan de gian.sldprt" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>48880666.255411059</Mass>
+<CenterOfMass>0.0054762216938479035 -0.91753782443580456 6.6652794053266931</CenterOfMass>
+<Inertia>20702476383.485725 28419309510.594288 47470524972.45993 -74589306.538901031 -624961.19557490421 -945337.51567807945</Inertia>
+</MassProperties>
+<GeometryFile name="phan de gian_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.92549019607843142" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.92549019607843142" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46274509803921571" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="pin" uid="pin*:*Default" version="104">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="pin.sldprt" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>950.33177771091221</Mass>
+<CenterOfMass>0 0 0.51508264462809883</CenterOfMass>
+<Inertia>552.64390583724082 552.64390583724082 237.920665637989 0 -7.3768471640463789e-15 0</Inertia>
+</MassProperties>
+<GeometryFile name="pin_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.92941176470588238" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.92941176470588238" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46470588235294119" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="support" uid="support*:*Default" version="104">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="support.sldprt" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>34154.283305884586</Mass>
+<CenterOfMass>-2.1356516857522629e-15 0 0.79943023155355919</CenterOfMass>
+<Inertia>49062.322285996714 1928517.667911733 1913307.7510389721 4.5550972537311737e-12 -3.4294862741944627e-11 7.5717210279435676e-11</Inertia>
+</MassProperties>
+<GeometryFile name="support_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.92941176470588238" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.92941176470588238" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46470588235294119" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="thanh support" uid="thanh support*:*Default" version="106">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="thanh support.sldprt" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>26124.697761258063</Mass>
+<CenterOfMass>0 -0.00066130992773506987 -2.2280702133054786e-15</CenterOfMass>
+<Inertia>2434929.7366254493 2434056.4956463426 16314.941143752143 -5.1331021024444628e-14 7.0198476661071847e-15 -2.3524738058529966e-14</Inertia>
+</MassProperties>
+<GeometryFile name="thanh support_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.92941176470588238" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.92941176470588238" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46470588235294119" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+</Parts>
+</SimscapeMultibodyImportXML>
